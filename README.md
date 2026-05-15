@@ -20,7 +20,7 @@ A lightweight, Git-like version control system built from scratch in Node.js. Su
 ## Installation
 
 ```bash
-git clone https://github.com/shivanshsingh05102000/vcs.git
+git clone https://github.com/priyaprajapati5709-beep/vcs.git
 cd vcs
 npm install
 npm link
@@ -140,12 +140,12 @@ VCS supports pushing and pulling from a remote server. The server exposes a REST
 ```bash
 curl -X POST http://localhost:3000/users \
   -H "Content-Type: application/json" \
-  -d '{"username": "shivansh"}'
+  -d '{"username": "priya"}'
 ```
 
 Response:
 ```json
-{ "id": 1, "username": "shivansh", "token": "<your-token>" }
+{ "id": 1, "username": "Priya", "token": "<your-token>" }
 ```
 
 Save the token — it authenticates every push.
@@ -390,4 +390,4 @@ Tests spin up an in-process Express server on a random port — no external setu
 
 ## Author
 
-Shivansh Singh — [GitHub](https://github.com/shivanshsingh05102000)
+priya prajapati — [GitHub](https://github.com/priyaprajapati5709-beep)
